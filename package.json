@@ -1,0 +1,1 @@
+{"description":"Hearth & Ledger — a household budget site for the Marlowe household, built for make.fun's best household budget site bounty.","name":"hearth-ledger","private":true,"scripts":{"hand-in":"node main.ts"},"type":"module","version":"1.0.0"}
